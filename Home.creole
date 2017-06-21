@@ -4,4 +4,4 @@ VereEngine is game planetary engine in process. I would create engine which will
 
 Signpost:
 
-[[https://github.com/VereWolf/VereEngine/wiki/Object's-Manager|]]
+[[https://github.com/VereWolf/VereEngine/wiki/Object's-Manager|Object's-Manager]]
