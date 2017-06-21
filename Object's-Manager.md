@@ -8,7 +8,7 @@ Object's Manager is core mechanism for creating other mechanisms and managing an
 
 * **class GameBaseObjectsStack** - managing of GameBaseObject
 
-* **class GameBaseObject** - base for all objects
+* **[[class GameBaseObject|https://github.com/VereWolf/VereEngine/wiki/class-GameBaseObject]]** - base for all objects
 
 * **class GameObject** - derived from GameBaseObject, it works with world coordinate
 
