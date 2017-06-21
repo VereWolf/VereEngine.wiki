@@ -4,6 +4,8 @@ It include struct StackOfMark which is block of repository of ID where are put I
 
 There is counter which create new id when element of StackOfMark has zero id inside.
 
+to call GetElement() take new id from StackOfMark block depository or from counter when depository is empty.
+
 **Know Issues:**
 
 * to call DeleteAllIDElements() do crash in StackOfMark because there is problem with "0xcdcdcdcd" address.
@@ -11,3 +13,5 @@ There is counter which create new id when element of StackOfMark has zero id ins
 * resizing feature of blocks of StackOfMark work bad, code is complex and I solve else priorities of my project
 
 * And I am not sure if StackOfMark is good name for the struct.
+
+* GetElement() -> I am not sure if TakeElement is better name for it.
