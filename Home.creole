@@ -4,4 +4,4 @@ VereEngine is game planetary engine in process. I would create engine which will
 
 Signpost:
 
-**Object's Manager**# 
+**Object's Manager**
