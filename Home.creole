@@ -12,6 +12,8 @@ Signpost:
 
 * **[[Streaming data|]]**
 
+* **[[Utilities|]]**
+
 * **[[Editor|]]**
 
 * **[[Planned features|]]**
