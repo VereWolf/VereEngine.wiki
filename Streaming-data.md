@@ -1,0 +1,1 @@
+Base for work with data from file. It will be expanded about compresion. Unstable now. 
