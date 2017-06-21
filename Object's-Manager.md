@@ -2,15 +2,24 @@
 
 Object's Manager is core mechanism for creating other mechanisms and managing of mechanisms and it include base objects structure which is base for other classes.
 
-Singpost:
+# Singpost:
 
 **class GameObjectsStackManager** - core of main managing headquarters
+
 **class GameBaseObjectsStack** - managing of GameBaseObject
+
 **class GameBaseObject** - base for all objects
+
 **class GameObject** - derived from GameBaseObject, it works with world coordinate
+
 **class GameObjectSpace** - derived from GameObject, importand for world-local coordinates of GameObject
+
 **class GameObjectsIDStack** managing of GameObject
+
 **class GameObjectsProcess** - include queue for processing
+
 **struct IDStack** - ID generator
+
 **class GameResourceObject** - probadly useless old part of code
+
 **class GameResourceObjectsStack** - probadly useless old part of code
