@@ -16,7 +16,7 @@ Object's Manager is core mechanism for creating other mechanisms and managing an
 
 * **class GameObjectsIDStack** managing of GameObject
 
-* **class GameObjectsProcess** - include queue for processing
+* **[[class GameObjectsProcess|https://github.com/VereWolf/VereEngine/wiki/class-GameObjectsStackManager]]** - include queue for processing
 
 * **[[struct IDStack|https://github.com/VereWolf/VereEngine/wiki/struct-IDStack]]** - ID generator
 
