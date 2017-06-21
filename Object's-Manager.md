@@ -2,7 +2,7 @@
 
 Object's Manager is core mechanism for creating other mechanisms and managing of mechanisms and it include base objects structure which is base for other classes.
 
-# Singpost:
+# Signpost 
 
 **class GameObjectsStackManager** - core of main managing headquarters
 
