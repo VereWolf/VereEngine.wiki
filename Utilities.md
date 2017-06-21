@@ -1,1 +1,2 @@
+# Signpost:
 [[class Camera|]]
