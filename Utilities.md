@@ -1,1 +1,1 @@
-class [[Camera|]]
+[[class Camera|]]
