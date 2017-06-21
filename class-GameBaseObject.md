@@ -1,0 +1,1 @@
+Base of all objects. It has save/load of all relevant variable of object to/from buffer.
