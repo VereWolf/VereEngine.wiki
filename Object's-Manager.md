@@ -4,7 +4,7 @@ Object's Manager is core mechanism for creating other mechanisms and managing an
 
 # Signpost 
 
-* **class GameObjectsStackManager** - core of main managing headquarters
+* **class [[GameObjectsStackManager|https://github.com/VereWolf/VereEngine/wiki/class-GameObjectsStackManager]]** - core of main managing headquarters
 
 * **class GameBaseObjectsStack** - managing of GameBaseObject
 
@@ -16,7 +16,7 @@ Object's Manager is core mechanism for creating other mechanisms and managing an
 
 * **class GameObjectsIDStack** managing of GameObject
 
-* **[[class GameObjectsProcess|https://github.com/VereWolf/VereEngine/wiki/class-GameObjectsStackManager]]** - include queue for processing
+* **class GameObjectsProcess** - include queue for processing
 
 * **[[struct IDStack|https://github.com/VereWolf/VereEngine/wiki/struct-IDStack]]** - ID generator
 
