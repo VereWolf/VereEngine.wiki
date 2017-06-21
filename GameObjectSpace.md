@@ -1,0 +1,1 @@
+It is derived from GameObject. GameObjectSpace is object with master role for slave objects.(world/local transform)
