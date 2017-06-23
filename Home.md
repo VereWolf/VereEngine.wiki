@@ -14,7 +14,7 @@ VereEngine is game planetary engine in process. I would create engine which will
 
 * **[[Renderer Device|https://github.com/VereWolf/VereEngine/wiki/Renderer-Device]]**
 
-* **[[Planet Terrain|]]**
+* **[[Planetary Terrain|]]**
 
 * **[[Streaming data|]]**
 
